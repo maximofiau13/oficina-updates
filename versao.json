@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "1.1.56",
-  "published_at": "2026-11-28T22:52:17Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v1.1.56/Instalador_OficinaMecanica_v1.1.56.exe",
-  "sha256": "43b6de9976c19b3752c41dbfa254710ae3ac8513f5e496ee2411aac85ca7e401",
-  "size": 80548881,
-  "notes": "Modo Rede (PC Principal e Terminais) com sincronizacao automatica de fotos de produtos e heranca de licenca, novo menu Configuracoes, busca rapida de pecas, correcao ao salvar orcamento e melhorias gerais de estabilidade e seguranca."
+  "version": "2.0.0",
+  "published_at": "2026-12-11T00:40:22Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.0/Instalador_OficinaMecanica_v2.0.0.exe",
+  "sha256": "890e9357c556de8bcb6255b05847ac6bab7b2dfb8fa5151289792d2fb65a2b06",
+  "size": 80622391,
+  "notes": "Versao 2.0.0: Correcao fiscal completa (fix E0008 na NFS-e, Entrada Fiscal com importacao XML, manifestacao conclusiva, duplicatas e estorno), novo modulo de Relatorios interativos com previa em tela, KPIs, grafico, Excel (.xlsx), PDF institucional e 6 novos relatorios gerenciais, e reforma completa de Produtos/Estoque (busca ultrarrapida assincrona sem travar PCs fracos, Kardex de movimentacoes, etiquetas Code128B corrigidas, reajuste seguro e baixa/estorno atomico em OS e Vendas)."
 }
