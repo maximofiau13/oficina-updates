@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.0",
-  "published_at": "2026-12-11T00:40:22Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.0/Instalador_OficinaMecanica_v2.0.0.exe",
-  "sha256": "890e9357c556de8bcb6255b05847ac6bab7b2dfb8fa5151289792d2fb65a2b06",
-  "size": 80622391,
-  "notes": "Versao 2.0.0: Correcao fiscal completa (fix E0008 na NFS-e, Entrada Fiscal com importacao XML, manifestacao conclusiva, duplicatas e estorno), novo modulo de Relatorios interativos com previa em tela, KPIs, grafico, Excel (.xlsx), PDF institucional e 6 novos relatorios gerenciais, e reforma completa de Produtos/Estoque (busca ultrarrapida assincrona sem travar PCs fracos, Kardex de movimentacoes, etiquetas Code128B corrigidas, reajuste seguro e baixa/estorno atomico em OS e Vendas)."
+  "version": "2.0.1",
+  "published_at": "2026-12-11T23:45:45Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.1/Instalador_OficinaMecanica_v2.0.1.exe",
+  "sha256": "d0b3064193fc62985912d695b854504170ee77986801920a6d0bc1fd45fa21cf",
+  "size": 80648659,
+  "notes": "v2.0.1: Correcao SSL/AIA na Ciencia e Manifestacao da SEFAZ; desempenho instantaneo em Entradas Fiscais; Margem Geral configuravel; codigo da nota mapeado para Cod. da Peca; busca assincrona de pecas em Entrada Fiscal, Vendas e Orcamentos; manutencao da ficha ao salvar peca nova; KPI Valor Parado (Venda) em Pecas sem Giro."
 }
