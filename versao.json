@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.1",
-  "published_at": "2026-12-11T23:45:45Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.1/Instalador_OficinaMecanica_v2.0.1.exe",
-  "sha256": "d0b3064193fc62985912d695b854504170ee77986801920a6d0bc1fd45fa21cf",
-  "size": 80648659,
-  "notes": "v2.0.1: Correcao SSL/AIA na Ciencia e Manifestacao da SEFAZ; desempenho instantaneo em Entradas Fiscais; Margem Geral configuravel; codigo da nota mapeado para Cod. da Peca; busca assincrona de pecas em Entrada Fiscal, Vendas e Orcamentos; manutencao da ficha ao salvar peca nova; KPI Valor Parado (Venda) em Pecas sem Giro."
+  "version": "2.0.2",
+  "published_at": "2026-12-15T15:38:25Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.2/Instalador_OficinaMecanica_v2.0.2.exe",
+  "sha256": "952669025b1e55d966a2291e5ca7c08ca75a9d5ba95ddd2cae4d606721905d06",
+  "size": 80667083,
+  "notes": "v2.0.2: Codigos Equivalentes/OEM indexados na busca; Grupos de Pecas Similares (Cross-Reference) com painel automatico em Vendas, OS/Orcamentos e Estoque; Historico de Compras e comparativo de menor custo por fornecedor na ficha do produto; campos Informacoes adicionais e Aplicacao expandidos."
 }
