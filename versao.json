@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.4",
-  "published_at": "2026-12-18T23:12:37Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.4/Instalador_OficinaMecanica_v2.0.4.exe",
-  "sha256": "4d5e476ff0f1da838e7ee6fb206fcde2d7e7489cba3b731c76f3e3b277c423f0",
-  "size": 70260605,
-  "notes": "v2.0.4: Etiquetas A4 oficiais e correcao da Pimaco 30, Pente Fino completo da OS (Ondas 1, 2 e 3: integridade, busca moderna com similares, PDF com nome/escape XML/valores, fallback Edge/Chrome, fotos no Terminal e Cancelar OS) e Otimizacao profunda de desempenho (Ondas A, B e C: SQLite tunado + 40 indices + user_version, lazy load, gzip na rede, QThread em CEP/placa e instalador 10 MB menor sem UPX)"
+  "version": "2.0.5",
+  "published_at": "2026-12-18T23:45:10Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.5/Instalador_OficinaMecanica_v2.0.5.exe",
+  "sha256": "d4c7eeef3f874aab1ef0d84d231070b3c62197bf13da0cfc86090017e76f2abe",
+  "size": 77978789,
+  "notes": "v2.0.5: Build protegido em codigo nativo (Nuitka + Zig) para OficinaMecanica e mobile_server, anti-rollback de relogio (DPAPI + Registro), trial persistente contra exclusao do arquivo, suporte a limite opcional de terminais em rede (max_terminais) e revogacao local"
 }
