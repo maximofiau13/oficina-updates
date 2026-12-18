@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.3",
-  "published_at": "2026-12-16T02:09:45Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.3/Instalador_OficinaMecanica_v2.0.3.exe",
-  "sha256": "daa2d6fc21678007de22d57a73baaa7fbc376396ff3d8cd0feffb414f5940f57",
-  "size": 80714687,
-  "notes": "v2.0.3: Central de WhatsApp e Pos-Venda (Agenda, Retorno/Revisao, Aniversariantes, Cobrancas PIX, Cotacao Fornecedores e Historico); Aba WhatsApp em Configuracoes (App Desktop Turbinado com PDF no Ctrl+V e Evolution API gratuita); Envio de PDF/PIX em 1 clique na OS/Orcamento, NF-e (DANFE), NFS-e (DANFSe) e Vendas."
+  "version": "2.0.4",
+  "published_at": "2026-12-18T23:12:37Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.4/Instalador_OficinaMecanica_v2.0.4.exe",
+  "sha256": "4d5e476ff0f1da838e7ee6fb206fcde2d7e7489cba3b731c76f3e3b277c423f0",
+  "size": 70260605,
+  "notes": "v2.0.4: Etiquetas A4 oficiais e correcao da Pimaco 30, Pente Fino completo da OS (Ondas 1, 2 e 3: integridade, busca moderna com similares, PDF com nome/escape XML/valores, fallback Edge/Chrome, fotos no Terminal e Cancelar OS) e Otimizacao profunda de desempenho (Ondas A, B e C: SQLite tunado + 40 indices + user_version, lazy load, gzip na rede, QThread em CEP/placa e instalador 10 MB menor sem UPX)"
 }
