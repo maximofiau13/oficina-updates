@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.5",
-  "published_at": "2026-12-21T22:39:49Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.5/Instalador_OficinaMecanica_v2.0.5.exe",
-  "sha256": "a29f0c55c1f3ce60e8ca6ac8d6f74573ffdb226a0e7be970a78839736bdd8131",
-  "size": 70266802,
-  "notes": "Versao 2.0.5 (PyInstaller - compatibilidade universal): protecoes de licenca (anti-rollback de relogio, trial persistente, max_terminais), correcao do caminho de instalacao (sempre em Program Files (x86)) e correcao do arranque automatico do servidor mobile."
+  "version": "2.0.6",
+  "published_at": "2026-12-22T23:22:09Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.6/Instalador_OficinaMecanica_v2.0.6.exe",
+  "sha256": "7b8afc9a841433d7a778478b022a8e644116f708fe2cee7171aeeda62944e05b",
+  "size": 70275856,
+  "notes": "Versao 2.0.6: melhoria na conversao de Orcamento para OS (orcamento=0, numero real da OS, separacao servico/peca, vinculo de checklist/fotos, abrir OS direto) e botao de envio de orcamento via WhatsApp (PDF ou texto com resumo dos itens)."
 }
