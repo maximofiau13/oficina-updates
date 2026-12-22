@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "2.0.6",
-  "published_at": "2026-12-22T23:22:09Z",
-  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.6/Instalador_OficinaMecanica_v2.0.6.exe",
-  "sha256": "7b8afc9a841433d7a778478b022a8e644116f708fe2cee7171aeeda62944e05b",
-  "size": 70275856,
-  "notes": "Versao 2.0.6: melhoria na conversao de Orcamento para OS (orcamento=0, numero real da OS, separacao servico/peca, vinculo de checklist/fotos, abrir OS direto) e botao de envio de orcamento via WhatsApp (PDF ou texto com resumo dos itens)."
+  "version": "2.0.7",
+  "published_at": "2026-12-22T23:59:45Z",
+  "installer_url": "https://github.com/maximofiau13/oficina-updates/releases/download/v2.0.7/Instalador_OficinaMecanica_v2.0.7.exe",
+  "sha256": "738648946ecc026eebcf68bf04436e10a5dd5a19f5848e4b864361926498e584",
+  "size": 70278594,
+  "notes": "Versao 2.0.7: WhatsApp de OS em andamento com modelo proprio (nao envia mais como orcamento), migracao automatica corrigindo OS antigas convertidas (orcamento=0), Contas a Receber unificando Pendente e Vencida, e regra automatica Orcamento Aprovado -> OS Aberta."
 }
